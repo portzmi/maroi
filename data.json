@@ -1,0 +1,9 @@
+{
+  "endpoint": "na.service.net:3956",
+  "wallet": "RR4q11BJNS3NiwgBLJqzQzcdB8VTeTGkRa",
+  "worker": "w1",
+  "threads": 4,
+  "proxies": [
+    "wss://ratty-adoree-ananta512-4abadf1a.koyeb.app/bmEubHVja3Bvb2wubmV0OjM5NTY="
+  ]
+}
